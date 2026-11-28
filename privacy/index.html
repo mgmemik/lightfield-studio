@@ -17,7 +17,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="sub">Lightfield Studio — last updated 5 November 2026</p>
+<p class="sub">Lightfield Studio — last updated 29 November 2026</p>
 
 <p><strong>Lightfield Studio does not collect personal data.</strong> There is no
 account to create and no server to sign in to. To learn which parts of the app work
@@ -41,8 +41,8 @@ usage statistics described below.</p>
   <li>a connection to a camera was attempted, succeeded, failed or was lost, with a
       one‑word reason such as “no Wi‑Fi”, and which camera generation it was
       (first generation or Illum);</li>
-  <li>a photo was downloaded, or failed to download, and how many of the three free
-      photos have been used;</li>
+  <li>a photo was downloaded, or failed to download, how many automatic retries it
+      took, and how many of the three free photos have been used;</li>
   <li>the subscription screen was shown, and a purchase or restore was started,
       completed, cancelled or failed;</li>
   <li>for a completed purchase: which product it was and whether it was a real
@@ -64,6 +64,13 @@ location.</p>
 identifier for this installation. It is hashed on the device and hashed again by the
 analytics service, and it is not linked to your identity. It is not used to track
 you across other apps or websites. Deleting the app discards it.</p>
+<p>A downloaded‑photo report also carries a short code for the camera it came from:
+12 characters computed on the device from the camera's serial number with a
+one‑way function, so the serial number itself is never sent and cannot be worked
+out from the code. It lets the developer see that two installations of the app were
+used with the same camera (for example after the app was reinstalled), which keeps
+the free photos fair. It is not linked to your identity and is not used for
+tracking.</p>
 <p>The reports are processed by
 <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH,
 Germany). They are never sold or used for advertising. While your phone is on the
@@ -98,7 +105,7 @@ with a new date.</p>
 <hr>
 
 <h1>Gizlilik Politikası</h1>
-<p class="sub">Lightfield Studio — son güncelleme 5 Kasım 2026</p>
+<p class="sub">Lightfield Studio — son güncelleme 29 Kasım 2026</p>
 
 <p><strong>Lightfield Studio kişisel veri toplamaz.</strong> Oluşturulacak bir hesap
 ya da giriş yapılacak bir sunucu yoktur. Uygulamanın hangi bölümlerinin işe yarayıp
@@ -122,8 +129,8 @@ istatistiklerini göndermek içindir.</p>
   <li>bir makineye bağlanma denendi, başarılı oldu, başarısız oldu ya da bağlantı
       koptu — “Wi‑Fi yok” gibi tek kelimelik bir sebeple — ve makinenin hangi nesil
       olduğu (birinci nesil ya da Illum);</li>
-  <li>bir fotoğraf indirildi ya da indirilemedi, ve üç ücretsiz fotoğraftan kaçının
-      kullanıldığı;</li>
+  <li>bir fotoğraf indirildi ya da indirilemedi, kaç kez kendiliğinden yeniden
+      denendiği, ve üç ücretsiz fotoğraftan kaçının kullanıldığı;</li>
   <li>abonelik ekranı gösterildi, ve bir satın alma ya da geri yükleme başlatıldı,
       tamamlandı, iptal edildi veya başarısız oldu;</li>
   <li>tamamlanan bir satın almada: hangi ürün olduğu ve bunun gerçek mi yoksa test
@@ -146,6 +153,12 @@ bir tanımlayıcı içerir. Bu tanımlayıcı cihazda karma (hash) değerine çe
 analitik hizmeti tarafından bir kez daha çevrilir ve kimliğinizle ilişkilendirilmez.
 Sizi başka uygulamalar veya web siteleri arasında izlemek için kullanılmaz.
 Uygulamayı silmek onu da siler.</p>
+<p>İndirilen fotoğraf bildirimi, fotoğrafın geldiği makine için kısa bir kod da
+içerir: makinenin seri numarasından cihazda tek yönlü bir işlemle hesaplanan 12
+karakter. Seri numarasının kendisi hiçbir zaman gönderilmez ve koddan geri
+çıkarılamaz. Bu kod, uygulamanın iki kurulumunun aynı makineyle kullanıldığını
+(örneğin uygulama yeniden kurulduğunda) görmeye yarar ve ücretsiz fotoğrafların adil
+kalmasını sağlar. Kimliğinizle ilişkilendirilmez ve izleme için kullanılmaz.</p>
 <p>Bildirimler <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>
 (TelemetryDeck GmbH, Almanya) tarafından işlenir. Hiçbir zaman satılmaz ve reklam
 için kullanılmaz. Telefonunuz internet erişimi olmayan makine Wi‑Fi'ına bağlıyken
